@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BRGRR</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+<h1>🍔 BRGRR Burger Builder</h1>
+<div>
+<input id="username" placeholder="Name">
+<button id="loginBtn">Login</button>
+<span id="welcome"></span>
+</div>
+</header>
+
+<main class="grid">
+
+<section>
+<h2>Choose Bun *</h2>
+<select id="bun">
+<option value="">Select</option>
+<option data-price="2">Sesame</option>
+<option data-price="3">Wheat</option>
+<option data-price="4">Gluten Free</option>
+</select>
+<p id="error" class="error"></p>
+
+<h2>Toppings</h2>
+<div id="toppings" class="toppings"></div>
+
+<button id="saveFav">Save Favorite</button>
+<button id="repeatFav">Repeat Favorite</button>
+</section>
+
+<section>
+<h2>Your Order</h2>
+<ul id="cart"></ul>
+<h3>Total: $<span id="total">0</span></h3>
+<button id="checkout" disabled>Checkout</button>
+<p id="msg"></p>
+</section>
+
+<section>
+<h2>Session History</h2>
+<ul id="history"></ul>
+</section>
+
+</main>
+
+<script src="js/script.js"></script>
+</body>
+</html>
